@@ -131,7 +131,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.40">
+  <addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.41">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
       <import addon="script.module.requests" version="2.9.1" />
@@ -139,8 +139,8 @@
     </requires>
     <extension point="xbmc.python.module" library="resources/modules" />
     <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Common code for jurialmunkey add-ons</summary>
       <description lang="en_GB">Common code required by TMDbHelper and other related jurialmunkey add-ons</description>
-      <description lang="zh_CN">TMDb 助手及其他相关 jurialmunkey 插件所需的通用代码</description>
       <license>GPL-3.0-or-later</license>
       <news>- Give each thread its own SimpleCache connection and close it explicitly
 - Isolate cache state and repair empty databases
@@ -807,14 +807,14 @@ v1.3.4 (2026-11-03)
       </assets>
     </extension>
   </addon>
-  <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3" provider-name="jurialmunkey" version="3.8.0">
+  <addon id="skin.arctic.fuse.3" name="Arctic Fuse 3" provider-name="jurialmunkey" version="3.8.2">
     <requires>
       <import addon="xbmc.gui" version="5.17.0" />
       <import addon="script.skinvariables" version="2.3.23" />
       <import addon="script.texturemaker" version="0.2.9" />
       <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
       <import addon="resource.images.weathericons.white" version="0.0.1" />
-      <import addon="resource.images.arctic.splash" version="1.1.1" />
+      <import addon="resource.images.arctic.splash" version="1.2.0" />
       <import addon="resource.images.studios.coloured" version="0.0.1" />
       <import addon="resource.font.inter.unicode" version="0.0.2" />
     </requires>
