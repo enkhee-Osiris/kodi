@@ -112,9 +112,18 @@ tiers:
       # copies below to match (check jurialmunkey/repository.jurialmunkey's
       # addon.xml for the current tier list).
       - id: plugin.video.themoviedb.helper
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/plugin.video.themoviedb.helper"
+        branch: "nexus"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: skin.arctic.fuse.3
         type: kodi_repo
@@ -136,33 +145,106 @@ tiers:
       # only handles portable Python/resource addons; a missing native
       # dependency like this is outside what it can fetch or build.
       - id: script.skinvariables
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/script.skinvariables"
+        branch: "nexus"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: script.texturemaker
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/script.texturemaker"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: resource.font.robotocjksc
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/resource.font.robotocjksc"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: script.module.jurialmunkey
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/script.module.jurialmunkey"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
+
+      - id: resource.images.arctic.splash
+        type: github
+        github_repo: "jurialmunkey/resource.images.arctic.splash"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
+
+      - id: resource.font.inter.unicode
+        type: github
+        github_repo: "jurialmunkey/resource.font.inter.unicode"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       # Arctic Mirage screensaver -- styled to match Arctic Fuse 3, by
       # drinfernoo (same skin-maintainer family as jurialmunkey). Its own
       # requirement (script.skinshortcuts) is already covered by Kodi's
       # built-in official repo.
       - id: screensaver.arctic.mirage
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/screensaver.arctic.mirage"
+        branch: "master"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       # Up Next episode-continuation prompt. MoojMidge's actively-maintained
       # fork is NOT used here: it hard-requires script.module.pil (a
@@ -242,9 +324,18 @@ tiers:
           - "screenshot-03.png"
 
       - id: plugin.video.themoviedb.helper
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/plugin.video.themoviedb.helper"
+        branch: "nexus"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: skin.arctic.fuse.3
         type: kodi_repo
@@ -266,29 +357,102 @@ tiers:
       # only handles portable Python/resource addons; a missing native
       # dependency like this is outside what it can fetch or build.
       - id: script.skinvariables
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/script.skinvariables"
+        branch: "nexus"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: script.texturemaker
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/script.texturemaker"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: resource.font.robotocjksc
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/resource.font.robotocjksc"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: script.module.jurialmunkey
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/script.module.jurialmunkey"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
+
+      - id: resource.images.arctic.splash
+        type: github
+        github_repo: "jurialmunkey/resource.images.arctic.splash"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
+
+      - id: resource.font.inter.unicode
+        type: github
+        github_repo: "jurialmunkey/resource.font.inter.unicode"
+        branch: "main"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       - id: screensaver.arctic.mirage
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/jurialmunkey/repository.jurialmunkey/master/omega/zips"
+        type: github
+        github_repo: "jurialmunkey/screensaver.arctic.mirage"
+        branch: "master"
+        subdir: ""
+        exclude:
+          - ".github"
+          - ".gitignore"
+          - ".gitattributes"
+          - ".vscode"
+          - "tests"
+          - "README.md"
+          - "CHANGELOG.md"
 
       # Up Next episode-continuation prompt. Sourced from the OFFICIAL
       # mirror (see omega tier's comment for why, not im85288's raw GitHub
