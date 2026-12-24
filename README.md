@@ -40,20 +40,24 @@ only.
 
 Everything under `zips/` is mirrored as-is from upstream **except POV**, whose
 upstream repo no longer serves it. POV is GPL-3.0, and this repo ships a locally
-patched build, `6.09.07`, kept in `vendor/`:
+patched build, `6.09.08`, kept in `vendor/`:
 
-- `vendor/plugin.video.pov-6.09.07.zip` -- the add-on zip that `sources.yaml`
+- `vendor/plugin.video.pov-6.09.08.zip` -- the add-on zip that `sources.yaml`
   mirrors (as a `zip_url` source) into `zips/plugin.video.pov/`.
-- `vendor/plugin.video.pov-6.09.07.diff` -- the exact differences from the
+- `vendor/plugin.video.pov-6.09.08.diff` -- the exact differences from the
   unmodified `6.09.06`.
 
-Changes in `6.09.07`: playback is resolved through Kodi's plugin handle (so Kodi no
-longer shows "Playback failed" after you stop a video), and the scraping screen,
-source list, source menu and Extra Info screens are restyled to match Arctic
-Fuse 3 (they use the skin's fonts, colors and highlight setting).
+Changes since `6.09.06`: playback (both the source picker and "play next
+episode") is resolved through Kodi's plugin handle, so Kodi no longer shows
+"Playback failed" after you stop a video, with a fallback that plays the stream
+directly if Kodi does not start it within 45 seconds. The scraping screen,
+source list, source menu, Extra Info screen and the Up Next / Skip Intro /
+Still watching popups are restyled to match Arctic Fuse 3 (they use the skin's
+fonts, colors and highlight setting).
 
-To ship a new patched build: put the new zip in `vendor/`, update the `url` in
-both tiers of `sources.yaml`, commit and push. The next build publishes it.
+To ship a new patched build: put the new zip in `vendor/` (remove the old one),
+update the `url` in both tiers of `sources.yaml`, commit and push. The next
+build publishes it.
 
 ## How it's built
 
