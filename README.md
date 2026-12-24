@@ -21,7 +21,8 @@ one repository source added to get everything you use.
 
 > Every raw URL in this repo targets GitHub repo `enkhee-Osiris/kodi` on
 > branch `main`. The exact substring `enkhee-Osiris/kodi/main` appears in
-> exactly two files: `repository.osiris/addon.xml` and this README.
+> exactly three files: `repository.osiris/addon.xml`, `sources.yaml` (the
+> vendored POV zip, see "Patched add-ons") and this README.
 
 ## Disclaimer
 
@@ -34,6 +35,25 @@ trademarks, and licenses belong to their respective original authors and
 maintainers. Nothing here is reviewed or endorsed on behalf of those
 authors. Provided "as is," with no warranty of any kind, for personal use
 only.
+
+## Patched add-ons
+
+Everything under `zips/` is mirrored as-is from upstream **except POV**, whose
+upstream repo no longer serves it. POV is GPL-3.0, and this repo ships a locally
+patched build, `6.09.07`, kept in `vendor/`:
+
+- `vendor/plugin.video.pov-6.09.07.zip` -- the add-on zip that `sources.yaml`
+  mirrors (as a `zip_url` source) into `zips/plugin.video.pov/`.
+- `vendor/plugin.video.pov-6.09.07.diff` -- the exact differences from the
+  unmodified `6.09.06`.
+
+Changes in `6.09.07`: playback is resolved through Kodi's plugin handle (so Kodi no
+longer shows "Playback failed" after you stop a video), and the scraping screen,
+source list, source menu and Extra Info screens are restyled to match Arctic
+Fuse 3 (they use the skin's fonts, colors and highlight setting).
+
+To ship a new patched build: put the new zip in `vendor/`, update the `url` in
+both tiers of `sources.yaml`, commit and push. The next build publishes it.
 
 ## How it's built
 

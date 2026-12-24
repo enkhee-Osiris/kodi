@@ -285,10 +285,11 @@ tiers:
         repo_addons_xml_url: "https://mirrors.kodi.tv/addons/omega/addons.xml"
         repo_datadir_url: "https://mirrors.kodi.tv/addons/omega"
 
+      # POV is patched locally (upstream repo is gone): the zip is committed under
+      # vendor/ and mirrored from there. See "Patched add-ons" in README.md.
       - id: plugin.video.pov
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/kodiyashimaru/repo/master/packages/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/kodiyashimaru/repo/master"
+        type: zip_url
+        url: "https://raw.githubusercontent.com/enkhee-Osiris/kodi/main/vendor/plugin.video.pov-6.09.07.zip"
 
       - id: script.module.magneto
         type: kodi_repo
@@ -475,10 +476,11 @@ tiers:
         repo_addons_xml_url: "https://mirrors.kodi.tv/addons/piers/addons.xml"
         repo_datadir_url: "https://mirrors.kodi.tv/addons/piers"
 
+      # POV is patched locally (upstream repo is gone): the zip is committed under
+      # vendor/ and mirrored from there. See "Patched add-ons" in README.md.
       - id: plugin.video.pov
-        type: kodi_repo
-        repo_addons_xml_url: "https://raw.githubusercontent.com/kodiyashimaru/repo/master/packages/addons.xml"
-        repo_datadir_url: "https://raw.githubusercontent.com/kodiyashimaru/repo/master"
+        type: zip_url
+        url: "https://raw.githubusercontent.com/enkhee-Osiris/kodi/main/vendor/plugin.video.pov-6.09.07.zip"
 
       - id: script.module.magneto
         type: kodi_repo
